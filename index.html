@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ABHINANDAN Grocery Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="brand-icon">🛒</span>
+        <div>
+          <span class="brand-name">ABHINANDAN</span>
+          <span class="brand-sub">Grocery Store</span>
+        </div>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO / HOME ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <p class="hero-tag">Your Neighbourhood Store</p>
+      <h1 class="hero-title">Fresh. Local.<br/><em>Always Stocked.</em></h1>
+      <p class="hero-desc">ABHINANDAN Grocery Store brings you the freshest produce, daily essentials, and quality groceries — right in your neighbourhood. Trusted by families, loved by the community.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary">Shop Products</a>
+        <a href="#contact" class="btn btn-outline">Visit Us</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap reveal-right">
+      <img src="grocery-shop.jpeg" alt="ABHINANDAN Grocery Store" class="hero-img" onerror="this.style.display='none'"/>
+      <div class="hero-badge">
+        <span class="badge-icon">✦</span>
+        <span>Est. in your neighbourhood</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES STRIP ===== -->
+  <section class="features-strip">
+    <div class="feature-item reveal">
+      <span class="feature-icon">🌿</span>
+      <div>
+        <strong>Fresh Daily</strong>
+        <p>Produce restocked every morning</p>
+      </div>
+    </div>
+    <div class="feature-item reveal">
+      <span class="feature-icon">🚚</span>
+      <div>
+        <strong>Local Delivery</strong>
+        <p>Delivered to your doorstep</p>
+      </div>
+    </div>
+    <div class="feature-item reveal">
+      <span class="feature-icon">💬</span>
+      <div>
+        <strong>Easy Ordering</strong>
+        <p>Walk in or visit us anytime</p>
+      </div>
+    </div>
+    <div class="feature-item reveal">
+      <span class="feature-icon">🏷️</span>
+      <div>
+        <strong>Best Prices</strong>
+        <p>Affordable for every family</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT US ===== -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="about-image-col reveal-left">
+        <div class="about-img-frame">
+          <img src="grocery-shop.jpeg" alt="Inside ABHINANDAN Grocery Store" class="about-img" onerror="this.parentElement.classList.add('no-img')"/>
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-stat-card reveal">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Happy Families Served</span>
+        </div>
+      </div>
+      <div class="about-text-col reveal-right">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">A Store Built on<br/>Trust &amp; Freshness</h2>
+        <p class="about-para">ABHINANDAN Grocery Store has been a cornerstone of this neighbourhood for years. We are a family-run local grocery shop dedicated to providing fresh produce, daily household essentials, and quality packaged goods at prices that every family can afford.</p>
+        <p class="about-para">We believe that shopping for groceries should be simple, friendly, and convenient. Our shelves are stocked carefully to meet the everyday needs of local residents and families — from fresh vegetables and fruits to spices, pulses, snacks, and more.</p>
+        <ul class="about-list">
+          <li><span class="check">✔</span> Fresh fruits &amp; vegetables daily</li>
+          <li><span class="check">✔</span> Wide range of branded &amp; local products</li>
+          <li><span class="check">✔</span> Friendly, personalised service</li>
+          <li><span class="check">✔</span> Competitive local pricing</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" style="margin-top:2rem;">Find Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="products section-pad" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Our Products</h2>
+        <p class="section-sub">From fresh farm produce to your daily pantry essentials — we have it all under one roof.</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fresh">Fresh Produce</button>
+        <button class="filter-btn" data-filter="staples">Staples</button>
+        <button class="filter-btn" data-filter="dairy">Dairy</button>
+        <button class="filter-btn" data-filter="snacks">Snacks</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card reveal" data-category="fresh">
+          <div class="product-img-wrap">
+            <img src="vegetables.jpg" alt="Fresh Vegetables" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🥦</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Fresh Produce</span>
+            <h3 class="product-name">Fresh Vegetables</h3>
+            <p class="product-desc">Tomatoes, onions, potatoes, leafy greens and seasonal vegetables — sourced fresh every day.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="fresh">
+          <div class="product-img-wrap">
+            <img src="fruits.jpg" alt="Fresh Fruits" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🍎</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Fresh Produce</span>
+            <h3 class="product-name">Fresh Fruits</h3>
+            <p class="product-desc">Bananas, mangoes, apples, guavas and a variety of seasonal fruits available daily.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="staples">
+          <div class="product-img-wrap">
+            <img src="pulses.jpg" alt="Dal and Pulses" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🫘</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Staples</span>
+            <h3 class="product-name">Dal &amp; Pulses</h3>
+            <p class="product-desc">Chana dal, moong, masoor, toor dal and all varieties of pulses at the best local prices.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="staples">
+          <div class="product-img-wrap">
+            <img src="rice-wheat.jpg" alt="Rice and Wheat" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🌾</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Staples</span>
+            <h3 class="product-name">Rice &amp; Wheat</h3>
+            <p class="product-desc">Basmati, sona masoori, atta, maida and other grains available in bulk and packets.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="staples">
+          <div class="product-img-wrap">
+            <img src="spices.jpg" alt="Spices and Masala" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🌶️</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Staples</span>
+            <h3 class="product-name">Spices &amp; Masala</h3>
+            <p class="product-desc">Haldi, jeera, dhaniya, garam masala, red chilli and all essential Indian spices.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="dairy">
+          <div class="product-img-wrap">
+            <img src="dairy.jpg" alt="Dairy Products" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🥛</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Dairy</span>
+            <h3 class="product-name">Dairy Products</h3>
+            <p class="product-desc">Fresh milk, paneer, curd, butter, ghee and other dairy essentials available daily.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="snacks">
+          <div class="product-img-wrap">
+            <img src="snacks.jpg" alt="Snacks and Biscuits" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🍪</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Snacks</span>
+            <h3 class="product-name">Snacks &amp; Biscuits</h3>
+            <p class="product-desc">Namkeen, chips, biscuits, cookies and popular branded snacks for the whole family.</p>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-category="staples">
+          <div class="product-img-wrap">
+            <img src="oil-sugar.jpg" alt="Oil and Sugar" onerror="this.parentElement.classList.add('img-fallback')"/>
+            <div class="fallback-icon">🫙</div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Staples</span>
+            <h3 class="product-name">Oil, Sugar &amp; Salt</h3>
+            <p class="product-desc">Cooking oils, refined sugar, iodised salt and other pantry staples in all pack sizes.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Reach Us</span>
+        <h2 class="section-title">Find Our Store</h2>
+        <p class="section-sub">Come visit us at our store — we are always happy to serve you.</p>
+      </div>
+
+      <div class="contact-info-solo reveal">
+        <div class="info-card">
+          <span class="info-icon">📍</span>
+          <div>
+            <strong>Store Address</strong>
+            <p>ABHINANDAN Grocery Store,<br/>Near Gol Chakkar, Trimurti Nagar,<br/>Dhar, Madhya Pradesh</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">🕐</span>
+          <div>
+            <strong>Store Hours</strong>
+            <p>Monday – Saturday: 7:00 AM – 9:00 PM<br/>Sunday: 8:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>abhinandan.grocery@email.com</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">🛒</span>
+        <div>
+          <span class="brand-name">ABHINANDAN</span>
+          <span class="brand-sub">Grocery Store</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2025 ABHINANDAN Grocery Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
